@@ -1,0 +1,137 @@
+# 10 Kelas Target ObjectGuide AI
+# Pemetaan resmi Open Images V6 -> kelas YOLO, COCO ID (baseline), dan sinonim lisan Bahasa Indonesia.
+
+num_classes: 10
+classes:
+  - id: 0
+    name: bottle
+    name_id: botol
+    open_images_labels:
+      - Bottle
+    coco_id: 39
+    synonyms_id:
+      - botol
+      - botol minum
+      - tempat minum
+      - tumbler
+      - air minum
+      - bottle
+
+  - id: 1
+    name: book
+    name_id: buku
+    open_images_labels:
+      - Book
+    coco_id: 73
+    synonyms_id:
+      - buku
+      - kitab
+      - novel
+      - catatan
+      - binder
+      - book
+
+  - id: 2
+    name: chair
+    name_id: kursi
+    open_images_labels:
+      - Chair
+    coco_id: 56
+    synonyms_id:
+      - kursi
+      - bangku
+      - tempat duduk
+      - chair
+
+  - id: 3
+    name: laptop
+    name_id: laptop
+    open_images_labels:
+      - Laptop
+    coco_id: 63
+    synonyms_id:
+      - laptop
+      - komputer jinjing
+      - notebook
+      - komputer
+      - macbook
+
+  - id: 4
+    name: mobile_phone
+    name_id: ponsel
+    open_images_labels:
+      - Mobile phone
+    coco_id: 67
+    synonyms_id:
+      - ponsel
+      - hp
+      - hape
+      - handphone
+      - telepon
+      - smartphone
+      - phone
+      - mobile phone
+
+  - id: 5
+    name: cup
+    name_id: gelas
+    open_images_labels:
+      - Coffee cup
+      - Mug
+    coco_id: 41
+    synonyms_id:
+      - gelas
+      - cangkir
+      - mug
+      - cangkir kopi
+      - cup
+
+  - id: 6
+    name: backpack
+    name_id: tas ransel
+    open_images_labels:
+      - Backpack
+    coco_id: 24
+    synonyms_id:
+      - tas ransel
+      - ransel
+      - tas
+      - tas punggung
+      - backpack
+
+  - id: 7
+    name: clock
+    name_id: jam
+    open_images_labels:
+      - Clock
+    coco_id: 74
+    synonyms_id:
+      - jam
+      - jam dinding
+      - jam meja
+      - weker
+      - clock
+
+  - id: 8
+    name: umbrella
+    name_id: payung
+    open_images_labels:
+      - Umbrella
+    coco_id: 25
+    synonyms_id:
+      - payung
+      - umbrella
+
+  - id: 9
+    name: remote_control
+    name_id: remot
+    open_images_labels:
+      - Remote control
+    coco_id: 65
+    synonyms_id:
+      - remot
+      - remote
+      - remote control
+      - pengendali jarak jauh
+      - remot tv
+      - remot ac

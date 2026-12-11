@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Datasets & large binary files (never commit)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model weights
+models/detection/*.pt
+models/detection/*.onnx
+models/detection/*.tflite
+models/whisper/*
+!models/whisper/.gitkeep
+models/tts/*
+!models/tts/.gitkeep
+yolov8*.pt
+
+# Experiment artifacts & temporary audio
+runs/
+experiments/runs/
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.zip
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+
+data/raw/*.zip
+data/processed/
+experiments/runs/
+runs/
+.venv/
+*.pt
+!mobile_pwa/models/best.onnx

@@ -1,0 +1,18 @@
+{
+  "name": "ObjectGuide AI Live",
+  "short_name": "ObjectGuide",
+  "description": "Deteksi objek live on-device untuk penyandang tunanetra dengan suara Bahasa Indonesia, arah, dan estimasi kedekatan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1120",
+  "theme_color": "#0EA5E9",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

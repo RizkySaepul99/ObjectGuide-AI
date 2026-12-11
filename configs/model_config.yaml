@@ -1,0 +1,42 @@
+# Konfigurasi Model & Pipeline ObjectGuide AI (Rp0, Baseline RTX 5050 + Ryzen 9)
+
+detection:
+  base_weights: yolov8n.pt
+  finetuned_weights: models/detection/best.pt
+  device: cuda
+  imgsz: 640
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+  max_det: 50
+
+training:
+  dataset_yaml: data/processed/openimages_yolo/dataset.yaml
+  epochs: 50
+  batch: 16
+  imgsz: 640
+  amp: true
+  patience: 10
+  workers: 4
+  seed: 42
+  project_dir: experiments/runs
+  run_name: yolov8n_objectguide
+
+asr:
+  model_size: small
+  language: id
+  device: cpu
+  compute_type: int8
+  vad_filter: true
+  beam_size: 5
+
+tts:
+  model_id: facebook/mms-tts-ind
+  device: cpu
+  sample_rate: 16000
+
+spatial:
+  left_max_ratio: 0.3333
+  right_min_ratio: 0.6667
+
+intent:
+  fuzzy_threshold: 78

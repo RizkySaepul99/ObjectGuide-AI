@@ -1,0 +1,152 @@
+{
+  "total_samples": 16,
+  "command_success_count": 16,
+  "command_success_rate_pct": 100.0,
+  "average_wer": null,
+  "details": [
+    {
+      "text": "Ada apa di depan saya?",
+      "expected_intent": "describe_scene",
+      "predicted_intent": "describe_scene",
+      "expected_class": null,
+      "predicted_class": null,
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Tolong jelaskan benda apa saja yang terlihat",
+      "expected_intent": "describe_scene",
+      "predicted_intent": "describe_scene",
+      "expected_class": null,
+      "predicted_class": null,
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Deskripsikan ruangan di sekitar saya",
+      "expected_intent": "describe_scene",
+      "predicted_intent": "describe_scene",
+      "expected_class": null,
+      "predicted_class": null,
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Ada berapa objek di depan?",
+      "expected_intent": "count_objects",
+      "predicted_intent": "count_objects",
+      "expected_class": null,
+      "predicted_class": null,
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Hitung jumlah botol di depan saya",
+      "expected_intent": "count_objects",
+      "predicted_intent": "count_objects",
+      "expected_class": "bottle",
+      "predicted_class": "bottle",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Berapa banyak kursi yang terdeteksi?",
+      "expected_intent": "count_objects",
+      "predicted_intent": "count_objects",
+      "expected_class": "chair",
+      "predicted_class": "chair",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Dimana botol saya?",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "bottle",
+      "predicted_class": "bottle",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Di mana letak ponselnya?",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "mobile_phone",
+      "predicted_class": "mobile_phone",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Cari tas ransel di sebelah mana",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "backpack",
+      "predicted_class": "backpack",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Posisi laptop ada di mana?",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "laptop",
+      "predicted_class": "laptop",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Cari remot tv dong",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "remote_control",
+      "predicted_class": "remote_control",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Apa fungsi botol?",
+      "expected_intent": "object_function",
+      "predicted_intent": "object_function",
+      "expected_class": "bottle",
+      "predicted_class": "bottle",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Kegunaan gelas untuk apa?",
+      "expected_intent": "object_function",
+      "predicted_intent": "object_function",
+      "expected_class": "cup",
+      "predicted_class": "cup",
+      "disambiguated": false,
+      "success": true
+    },
+    {
+      "text": "Benda itu buat apa?",
+      "expected_intent": "object_function",
+      "predicted_intent": "object_function",
+      "expected_class": "laptop",
+      "predicted_class": "laptop",
+      "disambiguated": true,
+      "success": true
+    },
+    {
+      "text": "Apa fungsi benda tersebut?",
+      "expected_intent": "object_function",
+      "predicted_intent": "object_function",
+      "expected_class": "laptop",
+      "predicted_class": "laptop",
+      "disambiguated": true,
+      "success": true
+    },
+    {
+      "text": "Dimana payungnya?",
+      "expected_intent": "find_object",
+      "predicted_intent": "find_object",
+      "expected_class": "umbrella",
+      "predicted_class": "umbrella",
+      "disambiguated": false,
+      "success": true
+    }
+  ]
+}

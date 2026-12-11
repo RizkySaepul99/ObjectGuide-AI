@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0EA5E9" />
+  <title>ObjectGuide AI Live (On-Device)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #0B1120;
+      --card: #111827;
+      --border: #38BDF8;
+      --text: #F9FAFB;
+      --muted: #94A3B8;
+      --accent: #0EA5E9;
+      --danger: #EF4444;
+      --success: #22C55E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 12px;
+      max-width: 640px;
+      margin-inline: auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 1.35rem;
+      margin: 0;
+    }
+    .badge {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #1E293B;
+      border: 1px solid #334155;
+      color: #38BDF8;
+      font-weight: 700;
+    }
+    .speech-banner {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 1.08rem;
+      line-height: 1.45;
+      min-height: 62px;
+      margin-bottom: 12px;
+    }
+    .viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid #1E293B;
+      margin-bottom: 12px;
+    }
+    #video, #overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .hud {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 17, 32, 0.78);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      color: #E2E8F0;
+      pointer-events: none;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    button {
+      min-height: 58px;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #FFF;
+      padding: 10px 12px;
+    }
+    #btnToggleLive { background: var(--accent); grid-column: span 2; }
+    #btnToggleLive.running { background: var(--danger); }
+    #btnVoiceAsk { background: #2563EB; }
+    #btnRepeat { background: #0F766E; }
+    #btnMute { background: #334155; grid-column: span 2; min-height: 46px; font-size: 0.95rem; }
+    details {
+      background: var(--card);
+      border: 1px solid #1F2937;
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-top: 8px;
+    }
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      padding: 4px 0;
+    }
+    .setting-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+    input[type="range"] { width: 52%; }
+    .note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>ObjectGuide AI Live</h1>
+    <span id="statusBadge" class="badge">Memuat model...</span>
+  </header>
+
+  <div id="speechBanner" class="speech-banner" role="status" aria-live="polite">
+    Menyiapkan model YOLOv8n on-device di HP Anda...
+  </div>
+
+  <div class="viewport">
+    <video id="video" playsinline autoplay muted></video>
+    <canvas id="overlay"></canvas>
+    <div id="hud" class="hud">v5 YOLOv8s | Siap mulai...</div>
+  </div>
+
+  <div class="controls">
+    <button id="btnToggleLive" disabled>Mulai Deteksi Live</button>
+    <button id="btnVoiceAsk" disabled>Tanya Suara</button>
+    <button id="btnRepeat" disabled>Ulangi Suara</button>
+    <button id="btnSwitchCam" style="background:#475569;grid-column:span 2;min-height:48px;font-size:0.98rem;">Ganti Lensa Kamera (1x / 0.5x)</button>
+    <button id="btnMute">Suara Otomatis: AKTIF</button>
+  </div>
+
+  <details>
+    <summary>Pengaturan Deteksi &amp; Suara</summary>
+    <div class="setting-row">
+      <label for="confSlider">Ambang Confidence: <strong id="confVal">0.40</strong></label>
+      <input id="confSlider" type="range" min="0.15" max="0.80" step="0.05" value="0.40" />
+    </div>
+    <div class="setting-row">
+      <label for="cooldownSlider">Jeda Suara Otomatis: <strong id="cooldownVal">3.5 dtk</strong></label>
+      <input id="cooldownSlider" type="range" min="1.5" max="8.0" step="0.5" value="3.5" />
+    </div>
+    <div class="setting-row">
+      <label for="chkProximity">Sebutkan estimasi kedekatan relatif</label>
+      <input id="chkProximity" type="checkbox" checked />
+    </div>
+    <div class="setting-row">
+      <label for="chkIndoor">Filter khusus objek dalam ruangan (32 kelas)</label>
+      <input id="chkIndoor" type="checkbox" checked />
+    </div>
+    <p class="note">
+      100% berjalan langsung di HP (YOLOv8n ONNX + Web Speech API Bahasa Indonesia).
+      Estimasi kedekatan (sangat dekat / dekat / sedang / jauh) dihitung dari ukuran relatif objek pada kamera 2D, bukan pengukuran meteran presisi.
+    </p>
+  </details>
+
+  <script src="./app.js?v=5"></script>
+</body>
+</html>

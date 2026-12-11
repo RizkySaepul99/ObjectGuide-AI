@@ -1,0 +1,54 @@
+========================================================================
+CATATAN TUGAS BESAR MACHINE LEARNING & AI - OBJECTGUIDE AI
+========================================================================
+
+Judul Proyek:
+Pengembangan Sistem Pengenalan Objek bagi Penyandang Tunanetra Berbasis
+YOLOv8n dengan Interaksi Suara Menggunakan Whisper-small Multilingual
+dan MMS-TTS Bahasa Indonesia.
+
+1. ISI PAKET ZIP PENGUMPULAN
+----------------------------
+- CATATAN_UNTUK_DOSEN.txt : Dokumen catatan ringkas ini.
+- model/                  : Jupyter Notebook utama (ObjectGuide_AI_Model_dan_Evaluasi.ipynb)
+                            beserta output eksekusinya, bobot hasil fine-tuning (best.pt),
+                            kode sumber modular (src/, app/main.py), dan konfigurasi (configs/).
+- dataset/                : Konfigurasi dataset Open Images V6 (10 kelas target, total 1.008
+                            gambar valid, split 70% train / 15% val / 15% test), metadata lisensi
+                            (licenses.csv & dataset_sources.csv), label YOLO, serta sampel gambar.
+- output/                 : Hasil evaluasi A/B Baseline COCO vs Fine-Tuned YOLOv8n
+                            (yolo_comparison.md/.json), kurva training (results.png,
+                            confusion_matrix.png), laporan benchmark latensi aktual
+                            (benchmark_report.md), serta sampel gambar deteksi & audio WAV TTS.
+
+2. RINGKASAN HASIL EVALUASI MODEL (HELD-OUT TEST SET: 152 GAMBAR, 340 OBJEK)
+----------------------------------------------------------------------------
+- Baseline Pretrained YOLOv8n (COCO, 10 kelas target):
+  Precision = 0.3594 | Recall = 0.4447 | mAP50 = 0.4274 | mAP50-95 = 0.3444
+- Fine-Tuned YOLOv8n (best.pt, Open Images V6):
+  Precision = 0.5540 | Recall = 0.5407 | mAP50 = 0.5212 | mAP50-95 = 0.3918
+- Kesimpulan: Fine-Tuned YOLOv8n unggul di seluruh metrik (+0.0938 mAP50 dan
+  +0.0474 mAP50-95) sehingga dipilih sebagai model utama aplikasi.
+- Catatan jujur: Kelas remote_control memiliki sampel terbatas pada split
+  validation Open Images V6 sehingga akurasi kelas tersebut masih rendah.
+
+3. ARSITEKTUR & KEBIJAKAN BIAYA (Rp0)
+-------------------------------------
+- 100% open-source / gratis tanpa API berbayar:
+  * Object Detection : YOLOv8n (ultralytics, AGPL-3.0) pada GPU NVIDIA RTX 5050.
+  * Speech Recognition: Whisper-small Multilingual (faster-whisper, MIT) pada CPU int8.
+  * Text-to-Speech   : MMS-TTS Bahasa Indonesia (facebook/mms-tts-ind, CC-BY-NC 4.0,
+                       atribusi Meta AI) pada CPU.
+  * Intent Router    : Rule-based + RapidFuzz (4 intent wajib + disambiguasi kata "itu").
+  * Antarmuka Demo   : Streamlit ramah Android TalkBack diakses dari Chrome HP Android
+                       via Cloudflare Quick Tunnel HTTPS gratis (cloudflared).
+
+4. CARA MENJALANKAN APLIKASI DEMO (SAAT PRESENTASI)
+---------------------------------------------------
+1. Aktifkan virtual environment Python 3.12 (.venv).
+2. Jalankan perintah berikut di folder proyek:
+   powershell -ExecutionPolicy Bypass -File scripts\run_mobile_demo.ps1 -Mode tunnel
+3. Buka URL https://*.trycloudflare.com yang muncul pada Chrome HP Android.
+
+Terima kasih atas perhatian dan bimbingannya.
+========================================================================

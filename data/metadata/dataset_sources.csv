@@ -1,0 +1,11 @@
+class_id,class_name,open_images_labels,train_boxes,val_boxes,test_boxes,total_boxes
+0,bottle,Bottle,323,99,76,498
+1,book,Book,542,104,74,720
+2,chair,Chair,544,168,115,827
+3,laptop,Laptop,43,20,7,70
+4,mobile_phone,Mobile phone,95,30,22,147
+5,cup,Coffee cup;Mug,171,31,34,236
+6,backpack,Backpack,23,5,4,32
+7,clock,Clock,18,3,3,24
+8,umbrella,Umbrella,25,6,4,35
+9,remote_control,Remote control,4,4,1,9

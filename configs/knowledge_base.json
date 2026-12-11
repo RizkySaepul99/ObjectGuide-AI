@@ -1,0 +1,62 @@
+{
+  "bottle": {
+    "nama_id": "botol",
+    "deskripsi": "Wadah berbentuk tabung dengan leher sempit untuk menyimpan air atau cairan.",
+    "fungsi": "Digunakan untuk menyimpan dan membawa air minum atau cairan lain agar tidak tumpah.",
+    "tips_aman": "Pastikan tutup botol terpasang rapat sebelum memindahkannya, dan raba perlahan dari sisi samping agar botol tidak tersenggol jatuh."
+  },
+  "book": {
+    "nama_id": "buku",
+    "deskripsi": "Kumpulan lembaran kertas terjilid yang berisi tulisan atau gambar.",
+    "fungsi": "Digunakan sebagai media membaca, belajar, atau mencatat informasi.",
+    "tips_aman": "Angkat buku dengan kedua tangan jika tebal agar tidak meluncur dari tumpukan meja."
+  },
+  "chair": {
+    "nama_id": "kursi",
+    "deskripsi": "Perabot berkaki yang memiliki dudukan dan umumnya dilengkapi sandaran punggung.",
+    "fungsi": "Digunakan sebagai tempat duduk saat beristirahat, belajar, atau bekerja.",
+    "tips_aman": "Perhatikan posisi kaki kursi di lantai agar tidak tersandung saat berjalan melewatinya."
+  },
+  "laptop": {
+    "nama_id": "laptop",
+    "deskripsi": "Komputer portabel lipat yang dilengkapi layar dan papan ketik.",
+    "fungsi": "Digunakan untuk bekerja, belajar, mengakses internet, dan menjalankan perangkat lunak.",
+    "tips_aman": "Jauhkan cairan seperti botol atau gelas dari sekitar laptop, dan pastikan kabel pengisi daya tidak melintang di jalur jalan."
+  },
+  "mobile_phone": {
+    "nama_id": "ponsel",
+    "deskripsi": "Perangkat komunikasi genggam berukuran kecil dengan layar sentuh.",
+    "fungsi": "Digunakan untuk berkomunikasi, mengakses informasi, navigasi, dan menjalankan aplikasi bantu seperti pembaca layar.",
+    "tips_aman": "Letakkan ponsel jauh dari tepi meja agar tidak mudah jatuh saat tersentuh."
+  },
+  "cup": {
+    "nama_id": "gelas",
+    "deskripsi": "Wadah minum terbuka berukuran genggam, termasuk cangkir atau mug bergagang.",
+    "fungsi": "Digunakan untuk menampung minuman seperti air, teh, atau kopi.",
+    "tips_aman": "Dekatkan punggung jari secara perlahan di dekat dinding gelas terlebih dahulu untuk mengecek apakah isinya panas sebelum mengangkatnya."
+  },
+  "backpack": {
+    "nama_id": "tas ransel",
+    "deskripsi": "Tas kain dengan dua tali bahu dan resleting untuk membawa barang.",
+    "fungsi": "Digunakan untuk menyimpan dan membawa perlengkapan harian seperti buku, laptop, atau botol minum di punggung.",
+    "tips_aman": "Simpan tas ransel merapat ke dinding atau bawah meja agar tali tas tidak tersangkut di kaki saat berjalan."
+  },
+  "clock": {
+    "nama_id": "jam",
+    "deskripsi": "Alat penunjuk waktu berbentuk jam dinding atau jam meja.",
+    "fungsi": "Digunakan untuk menunjukkan waktu dan membantu mengatur jadwal kegiatan harian.",
+    "tips_aman": "Jika berupa jam meja kaca, geser perlahan agar tidak terjatuh dan pecah."
+  },
+  "umbrella": {
+    "nama_id": "payung",
+    "deskripsi": "Alat lipat bertangkai dengan kanopi kain pelindung.",
+    "fungsi": "Digunakan untuk melindungi tubuh dari hujan atau terik matahari saat beraktivitas di luar ruangan.",
+    "tips_aman": "Arahkan ujung payung ke bawah menjauh dari wajah saat membuka atau melipatnya."
+  },
+  "remote_control": {
+    "nama_id": "remot",
+    "deskripsi": "Alat genggam persegi panjang dengan sejumlah tombol tekan.",
+    "fungsi": "Digunakan untuk mengendalikan perangkat elektronik seperti televisi atau pendingin ruangan dari jarak jauh.",
+    "tips_aman": "Simpan remot di tempat yang konsisten agar mudah ditemukan kembali saat dibutuhkan."
+  }
+}

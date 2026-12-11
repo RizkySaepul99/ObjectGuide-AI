@@ -1,0 +1,348 @@
+{
+  "model_file": "models/best.onnx",
+  "model_label": "YOLOv8s Custom (Teko + Magic Com + Indoor)",
+  "imgsz": 416,
+  "allowed_class_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "name": "backpack",
+      "name_id": "tas ransel",
+      "synonyms_id": [
+        "backpack",
+        "tas ransel"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "book",
+      "name_id": "buku",
+      "synonyms_id": [
+        "buku",
+        "book"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "bottle",
+      "name_id": "botol",
+      "synonyms_id": [
+        "bottle",
+        "botol"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "bus",
+      "name_id": "bus",
+      "synonyms_id": [
+        "bus"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "car",
+      "name_id": "mobil",
+      "synonyms_id": [
+        "mobil",
+        "car"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "chair",
+      "name_id": "kursi",
+      "synonyms_id": [
+        "chair",
+        "kursi"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "clock",
+      "name_id": "jam",
+      "synonyms_id": [
+        "jam",
+        "clock"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "cup",
+      "name_id": "gelas",
+      "synonyms_id": [
+        "cup",
+        "gelas"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "door",
+      "name_id": "pintu",
+      "synonyms_id": [
+        "pintu",
+        "door"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "kettle",
+      "name_id": "teko",
+      "synonyms_id": [
+        "kettle",
+        "teko"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "laptop",
+      "name_id": "laptop",
+      "synonyms_id": [
+        "laptop"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "mobile_phone",
+      "name_id": "ponsel",
+      "synonyms_id": [
+        "mobile phone",
+        "ponsel",
+        "mobile_phone"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "motorcycle",
+      "name_id": "sepeda motor",
+      "synonyms_id": [
+        "sepeda motor",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "person",
+      "name_id": "orang",
+      "synonyms_id": [
+        "person",
+        "orang"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "remote_control",
+      "name_id": "remot",
+      "synonyms_id": [
+        "remote control",
+        "remot",
+        "remote_control"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "rice_cooker",
+      "name_id": "magic com",
+      "synonyms_id": [
+        "magic com",
+        "rice_cooker",
+        "rice cooker"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "stairs",
+      "name_id": "tangga",
+      "synonyms_id": [
+        "stairs",
+        "tangga"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "table",
+      "name_id": "meja",
+      "synonyms_id": [
+        "table",
+        "meja"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "umbrella",
+      "name_id": "payung",
+      "synonyms_id": [
+        "payung",
+        "umbrella"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "vehicle",
+      "name_id": "kendaraan",
+      "synonyms_id": [
+        "kendaraan",
+        "vehicle"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "window",
+      "name_id": "jendela",
+      "synonyms_id": [
+        "jendela",
+        "window"
+      ]
+    }
+  ],
+  "knowledge_base": {
+    "bottle": {
+      "nama_id": "botol",
+      "deskripsi": "Wadah berbentuk tabung dengan leher sempit untuk menyimpan air atau cairan.",
+      "fungsi": "Digunakan untuk menyimpan dan membawa air minum atau cairan lain agar tidak tumpah.",
+      "tips_aman": "Pastikan tutup botol terpasang rapat sebelum memindahkannya, dan raba perlahan dari sisi samping agar botol tidak tersenggol jatuh."
+    },
+    "book": {
+      "nama_id": "buku",
+      "deskripsi": "Kumpulan lembaran kertas terjilid yang berisi tulisan atau gambar.",
+      "fungsi": "Digunakan sebagai media membaca, belajar, atau mencatat informasi.",
+      "tips_aman": "Angkat buku dengan kedua tangan jika tebal agar tidak meluncur dari tumpukan meja."
+    },
+    "chair": {
+      "nama_id": "kursi",
+      "deskripsi": "Perabot berkaki yang memiliki dudukan dan umumnya dilengkapi sandaran punggung.",
+      "fungsi": "Digunakan sebagai tempat duduk saat beristirahat, belajar, atau bekerja.",
+      "tips_aman": "Perhatikan posisi kaki kursi di lantai agar tidak tersandung saat berjalan melewatinya."
+    },
+    "laptop": {
+      "nama_id": "laptop",
+      "deskripsi": "Komputer portabel lipat yang dilengkapi layar dan papan ketik.",
+      "fungsi": "Digunakan untuk bekerja, belajar, mengakses internet, dan menjalankan perangkat lunak.",
+      "tips_aman": "Jauhkan cairan seperti botol atau gelas dari sekitar laptop, dan pastikan kabel pengisi daya tidak melintang di jalur jalan."
+    },
+    "mobile_phone": {
+      "nama_id": "ponsel",
+      "deskripsi": "Perangkat komunikasi genggam berukuran kecil dengan layar sentuh.",
+      "fungsi": "Digunakan untuk berkomunikasi, mengakses informasi, navigasi, dan menjalankan aplikasi bantu seperti pembaca layar.",
+      "tips_aman": "Letakkan ponsel jauh dari tepi meja agar tidak mudah jatuh saat tersentuh."
+    },
+    "cup": {
+      "nama_id": "gelas",
+      "deskripsi": "Wadah minum terbuka berukuran genggam, termasuk cangkir atau mug bergagang.",
+      "fungsi": "Digunakan untuk menampung minuman seperti air, teh, atau kopi.",
+      "tips_aman": "Dekatkan punggung jari secara perlahan di dekat dinding gelas terlebih dahulu untuk mengecek apakah isinya panas sebelum mengangkatnya."
+    },
+    "backpack": {
+      "nama_id": "tas ransel",
+      "deskripsi": "Tas kain dengan dua tali bahu dan resleting untuk membawa barang.",
+      "fungsi": "Digunakan untuk menyimpan dan membawa perlengkapan harian seperti buku, laptop, atau botol minum di punggung.",
+      "tips_aman": "Simpan tas ransel merapat ke dinding atau bawah meja agar tali tas tidak tersangkut di kaki saat berjalan."
+    },
+    "clock": {
+      "nama_id": "jam",
+      "deskripsi": "Alat penunjuk waktu berbentuk jam dinding atau jam meja.",
+      "fungsi": "Digunakan untuk menunjukkan waktu dan membantu mengatur jadwal kegiatan harian.",
+      "tips_aman": "Jika berupa jam meja kaca, geser perlahan agar tidak terjatuh dan pecah."
+    },
+    "umbrella": {
+      "nama_id": "payung",
+      "deskripsi": "Alat lipat bertangkai dengan kanopi kain pelindung.",
+      "fungsi": "Digunakan untuk melindungi tubuh dari hujan atau terik matahari saat beraktivitas di luar ruangan.",
+      "tips_aman": "Arahkan ujung payung ke bawah menjauh dari wajah saat membuka atau melipatnya."
+    },
+    "remote_control": {
+      "nama_id": "remot",
+      "deskripsi": "Alat genggam persegi panjang dengan sejumlah tombol tekan.",
+      "fungsi": "Digunakan untuk mengendalikan perangkat elektronik seperti televisi atau pendingin ruangan dari jarak jauh.",
+      "tips_aman": "Simpan remot di tempat yang konsisten agar mudah ditemukan kembali saat dibutuhkan."
+    },
+    "bus": {
+      "nama_id": "bus",
+      "deskripsi": "Benda bus yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek bus di lingkungan sekitar Anda.",
+      "tips_aman": "Waspada, ada kendaraan bus di sekitar Anda."
+    },
+    "car": {
+      "nama_id": "mobil",
+      "deskripsi": "Benda mobil yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek mobil di lingkungan sekitar Anda.",
+      "tips_aman": "Waspada, ada mobil di sekitar Anda."
+    },
+    "door": {
+      "nama_id": "pintu",
+      "deskripsi": "Benda pintu yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek pintu di lingkungan sekitar Anda.",
+      "tips_aman": "Raba perlahan gagang pintu sebelum mendorong atau menarik."
+    },
+    "kettle": {
+      "nama_id": "teko",
+      "deskripsi": "Benda teko yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek teko di lingkungan sekitar Anda.",
+      "tips_aman": "Hati-hati, teko listrik mungkin berisi air panas; pegang hanya bagian gagangnya."
+    },
+    "motorcycle": {
+      "nama_id": "sepeda motor",
+      "deskripsi": "Benda sepeda motor yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek sepeda motor di lingkungan sekitar Anda.",
+      "tips_aman": "Waspada, ada sepeda motor di sekitar Anda."
+    },
+    "person": {
+      "nama_id": "orang",
+      "deskripsi": "Benda orang yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek orang di lingkungan sekitar Anda.",
+      "tips_aman": "Ada orang di depan Anda, sesuaikan langkah agar tidak bertabrakan."
+    },
+    "rice_cooker": {
+      "nama_id": "magic com",
+      "deskripsi": "Benda magic com yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek magic com di lingkungan sekitar Anda.",
+      "tips_aman": "Hati-hati, bagian atas magic com bisa mengeluarkan uap panas saat memasak."
+    },
+    "stairs": {
+      "nama_id": "tangga",
+      "deskripsi": "Benda tangga yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek tangga di lingkungan sekitar Anda.",
+      "tips_aman": "Hati-hati ada tangga di depan Anda, gunakan pegangan tangga jika tersedia."
+    },
+    "table": {
+      "nama_id": "meja",
+      "deskripsi": "Benda meja yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek meja di lingkungan sekitar Anda.",
+      "tips_aman": "Waspadai sudut dan tepi meja di depan Anda saat melangkah."
+    },
+    "vehicle": {
+      "nama_id": "kendaraan",
+      "deskripsi": "Benda kendaraan yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek kendaraan di lingkungan sekitar Anda.",
+      "tips_aman": "Waspada, ada kendaraan besar di sekitar Anda."
+    },
+    "window": {
+      "nama_id": "jendela",
+      "deskripsi": "Benda jendela yang terdeteksi di sekitar Anda.",
+      "fungsi": "Merupakan objek jendela di lingkungan sekitar Anda.",
+      "tips_aman": "Perhatikan bingkai kaca jendela di sekitar Anda."
+    }
+  }
+}

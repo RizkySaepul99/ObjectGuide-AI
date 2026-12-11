@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-11 02:33:39",
+  "dataset_yaml": "C:\\Users\\Eizkt\\OneDrive\\Documents\\MK Semester 6\\MK Machine Learning AI\\TugasBesar\\ObjectGuide-AI\\data\\processed\\openimages_yolo\\dataset.yaml",
+  "baseline_coco": {
+    "precision": 0.3594,
+    "recall": 0.4447,
+    "map50": 0.4274,
+    "map50_95": 0.3444
+  },
+  "finetuned_yolov8n": {
+    "precision": 0.554,
+    "recall": 0.5407,
+    "map50": 0.5212,
+    "map50_95": 0.3918
+  },
+  "recommendation": "Gunakan **Fine-Tuned YOLOv8n (`models/detection/best.pt`)** karena mAP50-95 pada held-out test set sama atau lebih tinggi dibanding Baseline COCO."
+}

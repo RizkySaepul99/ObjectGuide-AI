@@ -1,0 +1,30 @@
+# ObjectGuide AI - Rp0 Open-Source Dependencies
+# NOTE: PyTorch (torch, torchvision, torchaudio) with CUDA 13.0 is installed
+# separately by scripts/setup_windows.ps1 using:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130
+
+# Object Detection & Vision
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+pillow>=10.4.0
+numpy>=1.26.4,<2.3.0
+
+# Speech Recognition (ASR - CPU int8) & Text-to-Speech (MMS-TTS - CPU)
+faster-whisper>=1.1.0
+transformers>=4.46.0
+accelerate>=1.0.0
+huggingface-hub>=0.26.0
+scipy>=1.13.0
+soundfile>=0.12.1
+av>=13.0.0
+
+# Intent Routing, Config, & Dataset Curation
+rapidfuzz>=3.10.0
+pyyaml>=6.0.2
+pandas>=2.2.0
+fiftyone>=1.0.0
+
+# UI, System Monitoring, & Testing
+streamlit>=1.41.0
+psutil>=6.0.0
+pytest>=8.3.0

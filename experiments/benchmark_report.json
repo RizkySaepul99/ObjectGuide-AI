@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-12-11 03:00:16",
+  "model_detection": "best.pt",
+  "device_detection": "cuda:0",
+  "device_asr": "cpu (int8)",
+  "device_tts": "cpu",
+  "summary_metrics": {
+    "avg_detection_ms": 236.73,
+    "avg_asr_s": 3.1,
+    "avg_tts_s": 2.267,
+    "avg_e2e_1tap_s": 2.736,
+    "avg_e2e_voice_s": 5.012,
+    "process_ram_gb": 2.26,
+    "peak_gpu_vram_mb": 47.15
+  },
+  "one_tap_samples": [
+    {
+      "image": "00e0a53e14bf2447.jpg",
+      "num_detected": 2,
+      "classes": [
+        "gelas",
+        "gelas"
+      ],
+      "response_text": "Di depan Anda terdeteksi 2 objek, yaitu 1 gelas di tengah dan 1 gelas di sebelah kanan.",
+      "detection_ms": 1066.41,
+      "tts_s": 3.027,
+      "total_1tap_s": 4.144,
+      "saved_image": "sample_det_1_00e0a53e14bf2447.jpg",
+      "saved_audio": "sample_tts_1tap_1.wav"
+    },
+    {
+      "image": "043f3655deab6e7c.jpg",
+      "num_detected": 1,
+      "classes": [
+        "ponsel"
+      ],
+      "response_text": "Di depan Anda terdeteksi 1 objek, yaitu 1 ponsel di tengah.",
+      "detection_ms": 32.26,
+      "tts_s": 1.831,
+      "total_1tap_s": 1.873,
+      "saved_image": "sample_det_2_043f3655deab6e7c.jpg",
+      "saved_audio": "sample_tts_1tap_2.wav"
+    },
+    {
+      "image": "04d9284ebdc41aeb.jpg",
+      "num_detected": 1,
+      "classes": [
+        "botol"
+      ],
+      "response_text": "Di depan Anda terdeteksi 1 objek, yaitu 1 botol di sebelah kanan.",
+      "detection_ms": 52.83,
+      "tts_s": 2.112,
+      "total_1tap_s": 2.176,
+      "saved_image": "sample_det_3_04d9284ebdc41aeb.jpg",
+      "saved_audio": "sample_tts_1tap_3.wav"
+    },
+    {
+      "image": "06e011fbb8d24f19.jpg",
+      "num_detected": 3,
+      "classes": [
+        "kursi",
+        "kursi",
+        "kursi"
+      ],
+      "response_text": "Di depan Anda terdeteksi 3 objek, yaitu 1 kursi di sebelah kiri, 1 kursi di tengah, dan 1 kursi di sebelah kanan.",
+      "detection_ms": 13.99,
+      "tts_s": 3.409,
+      "total_1tap_s": 3.435,
+      "saved_image": "sample_det_4_06e011fbb8d24f19.jpg",
+      "saved_audio": "sample_tts_1tap_4.wav"
+    },
+    {
+      "image": "07b12cccb39c75a5.jpg",
+      "num_detected": 1,
+      "classes": [
+        "kursi"
+      ],
+      "response_text": "Di depan Anda terdeteksi 1 objek, yaitu 1 kursi di tengah.",
+      "detection_ms": 18.14,
+      "tts_s": 2.025,
+      "total_1tap_s": 2.054,
+      "saved_image": "sample_det_5_07b12cccb39c75a5.jpg",
+      "saved_audio": "sample_tts_1tap_5.wav"
+    }
+  ],
+  "voice_samples": [
+    {
+      "spoken_command": "Ada apa di depan saya?",
+      "asr_transcript": "Tada apa di depan saya?",
+      "predicted_intent": "describe_scene",
+      "response_text": "Di depan Anda terdeteksi 1 objek, yaitu 1 kursi di tengah.",
+      "asr_s": 3.234,
+      "tts_s": 1.934,
+      "total_voice_s": 5.173,
+      "saved_audio": "sample_voice_answer_1.wav"
+    },
+    {
+      "spoken_command": "Berapa jumlah objek di depan?",
+      "asr_transcript": "berapa jumlah obyek di depan",
+      "predicted_intent": "count_objects",
+      "response_text": "Total ada 1 objek di depan Anda, yaitu 1 kursi.",
+      "asr_s": 3.039,
+      "tts_s": 1.789,
+      "total_voice_s": 4.829,
+      "saved_audio": "sample_voice_answer_2.wav"
+    },
+    {
+      "spoken_command": "Apa fungsi benda itu?",
+      "asr_transcript": "Apasung si benda itu?",
+      "predicted_intent": "describe_scene",
+      "response_text": "Di depan Anda terdeteksi 1 objek, yaitu 1 kursi di tengah.",
+      "asr_s": 3.028,
+      "tts_s": 2.006,
+      "total_voice_s": 5.035,
+      "saved_audio": "sample_voice_answer_3.wav"
+    }
+  ]
+}
